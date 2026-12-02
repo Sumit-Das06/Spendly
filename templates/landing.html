@@ -10,6 +10,16 @@
 
 <section class="lh">
     <div class="lh-inner">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+        <div class="lh-flash">
+            {% for category, message in messages %}
+            <div class="{{ 'auth-success' if category == 'success' else 'auth-error' }}">{{ message }}</div>
+            {% endfor %}
+        </div>
+        {% endif %}
+        {% endwith %}
+
         <div class="lh-badge">
             <span class="lh-badge-dot"></span>
             Free to use · No credit card needed

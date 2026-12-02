@@ -250,3 +250,10 @@
     .lh-btn { font-size: 1.1rem; padding: 0.85rem 1.75rem; }
     .lh-stats { grid-template-columns: 1fr; }
 }
+
+/* Flash messages (e.g. after logout) */
+.lh-flash {
+    max-width: var(--auth-width);
+    margin: 0 auto 1.5rem;
+    text-align: left;
+}
